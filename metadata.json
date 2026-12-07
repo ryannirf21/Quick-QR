@@ -1,0 +1,6 @@
+{
+  "name": "QuickQR",
+  "description": "Aplikasi utilitas Android modern untuk mengubah teks dan tautan menjadi kode QR tajam dengan ukuran dan resolusi yang dapat disesuaikan, serta menyimpannya langsung ke Galeri sebagai PNG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

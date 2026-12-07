@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QuickQR</string>
+
+    <!-- Header -->
+    <string name="cd_app_logo">Ikon aplikasi QuickQR</string>
+    <string name="status_ready">Siap</string>
+    <string name="status_qr_active">QR Aktif</string>
+
+    <!-- Input Card -->
+    <string name="clipboard_banner_prefix">Tempel dari clipboard: \"%1$s\"</string>
+    <string name="cd_clipboard_banner">Tempel teks dari clipboard</string>
+    <string name="input_placeholder">Tempel atau ketik teks / tautan...</string>
+    <string name="action_paste">Tempel</string>
+    <string name="cd_action_paste">Tempel dari clipboard</string>
+    <string name="action_clear">Hapus</string>
+    <string name="cd_action_clear">Hapus teks</string>
+    <string name="content_type_link">Tautan</string>
+    <string name="content_type_text">Teks</string>
+    <string name="clipboard_empty_notice">Clipboard belum berisi teks</string>
+
+    <!-- QR Preview Card -->
+    <string name="empty_qr_helper">Salin teks atau link, lalu ketuk Tempel untuk membuat QR</string>
+    <string name="cd_empty_qr_viewfinder">Pratinjau QR kosong</string>
+    <string name="cd_generated_qr">Kode QR untuk %1$s</string>
+    <string name="qr_spec_format">%1$d × %1$d px  •  %2$s (%3$d%%)</string>
+    <string name="qr_error_generation">Teks terlalu panjang untuk dibuat menjadi QR</string>
+
+    <!-- Customization Card -->
+    <string name="section_qr_complexity">Ukuran &amp; Ketahanan QR</string>
+    <string name="complexity_low">Rendah</string>
+    <string name="complexity_low_subtitle">Simpel</string>
+    <string name="complexity_low_hint">Pemulihan 7% • Pola ringkas</string>
+    <string name="complexity_medium">Sedang</string>
+    <string name="complexity_medium_subtitle">Seimbang</string>
+    <string name="complexity_medium_hint">Pemulihan 15% • Harian</string>
+    <string name="complexity_high">Tinggi</string>
+    <string name="complexity_high_subtitle">Tahan Rusak</string>
+    <string name="complexity_high_hint">Pemulihan 30% • Maksimal</string>
+
+    <string name="section_resolution">Resolusi</string>
+    <string name="resolution_low">Rendah</string>
+    <string name="resolution_medium">Sedang</string>
+    <string name="resolution_high">Tinggi</string>
+    <string name="resolution_px_format">%1$d px</string>
+
+    <!-- Bottom Action Dock & Feedback -->
+    <string name="action_save_to_gallery">Simpan ke Galeri</string>
+    <string name="action_saving">Menyimpan…</string>
+    <string name="action_saved_to_gallery">Tersimpan di Galeri</string>
+    <string name="snackbar_saved_success">PNG %1$d px tersimpan di Galeri</string>
+    <string name="snackbar_open_gallery">Buka</string>
+    <string name="snackbar_save_error">Gagal menyimpan gambar ke Galeri</string>
+    <string name="snackbar_open_error">Tidak ada aplikasi galeri untuk membuka gambar</string>
+    <string name="snackbar_storage_permission_denied">Izin penyimpanan diperlukan untuk menyimpan ke Galeri</string>
+</resources>
